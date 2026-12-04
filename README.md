@@ -1,4 +1,6 @@
-# Vitalitree Landing Page (VDEV-023)
+# Grove Landing Page (VDEV-023)
+
+Grove was formerly called Vitalitree. Repository, Cloudflare worker and demo URLs still use the old name.
 
 A single static `index.html` file with no build step and no dependencies. The only external request loads Atkinson Hyperlegible from Google Fonts.
 
@@ -8,7 +10,7 @@ The design tokens (colours, type, radius, spacing) come from the POC style guide
 
 Pricing, hosting and privacy claims come from the team's Startup Studio doc and the M3 Business Model Canvas. Update the page if those change.
 
-The logo lives in `assets/`: `logo-160.png` (nav and footer), `logo-512.png` (social preview) and `favicon.png`.
+The logo lives in `assets/`: `grove-logo.svg` (wordmark, nav and footer), `grove-mark.svg` (the "G" mark), `logo-160.png` (apple-touch icon), `logo-512.png` (social preview) and `favicon.png`. The PNGs are rendered from the SVGs.
 
 ## Preview locally
 

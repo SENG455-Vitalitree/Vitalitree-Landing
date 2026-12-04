@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 231.5 300 300" width="300" height="300" role="img" aria-label="Grove">
+  <title>Grove</title>
+  <rect x="-5" y="231.5" width="300" height="300" fill="#FFFFFF"/>
+  <path fill="#3B6178" d="M251.9 339 A115 115 0 1 0 259.9 387 H231.8 A87 87 0 1 1 220.9 339 Z"/>
+  <defs><clipPath id="g-edge"><circle cx="145" cy="381.5" r="115"/></clipPath></defs>
+  <g clip-path="url(#g-edge)">
+    <path d="M103 379 H140 L160 407 L200 351 L220 379 H270" fill="none" stroke="#609BBE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
