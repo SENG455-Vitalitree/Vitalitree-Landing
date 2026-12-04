@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Vitalitree — public product landing page (VDEV-023)
+  Grove — public product landing page (VDEV-023)
 
   Static, dependency-free page: drop this folder on Netlify, Vercel, or
   GitHub Pages as-is. Design tokens mirror the POC style guide
@@ -14,13 +14,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vitalitree — Your family's health records, together</title>
+    <title>Grove — Your family's health records, together</title>
     <meta
       name="description"
-      content="Vitalitree keeps your whole family's health records in one simple, shared, private place. Snap a photo of any medical document, prep for visits together, and stay on the same page."
+      content="Grove keeps your whole family's health records in one simple, shared, private place. Snap a photo of any medical document, prep for visits together, and stay on the same page."
     />
-    <meta name="theme-color" content="#0F4C5C" />
-    <meta property="og:title" content="Vitalitree — Your family's health records, together" />
+    <meta name="theme-color" content="#3B6178" />
+    <meta property="og:title" content="Grove — Your family's health records, together" />
     <meta
       property="og:description"
       content="One simple, shared, private health record for families caring for an aging parent."
@@ -39,11 +39,11 @@
     <style>
       /* ---------- Tokens (from POC style guide) ---------- */
       :root {
-        --teal: #0f4c5c;
-        --teal-pressed: #0a3640;
+        --teal: #3b6178;
+        --teal-pressed: #2c4a5c;
         --background: #eef3f6;
         --surface: #ffffff;
-        --tint: #e3eef2;
+        --tint: #e6eef3;
         --text: #14232b;
         --text-soft: #4a5b64;
         --border: #b9c7ce;
@@ -288,8 +288,8 @@
         color: var(--teal);
       }
       .brand-logo {
-        width: 44px;
-        height: 44px;
+        width: auto;
+        height: 36px;
         flex: none;
       }
       .nav-links {
@@ -340,7 +340,7 @@
         inset: -20% -10% auto auto;
         width: 720px;
         height: 720px;
-        background: radial-gradient(closest-side, rgba(15, 76, 92, 0.12), transparent);
+        background: radial-gradient(closest-side, rgba(59, 97, 120, 0.12), transparent);
         pointer-events: none;
       }
       .hero-grid {
@@ -417,7 +417,7 @@
         border-radius: 46px;
         padding: 12px;
         box-shadow:
-          0 30px 60px -20px rgba(15, 76, 92, 0.45),
+          0 30px 60px -20px rgba(59, 97, 120, 0.45),
           0 12px 24px -12px rgba(20, 35, 43, 0.35);
         position: relative;
       }
@@ -896,7 +896,7 @@
         font-size: 18px;
       }
       .compare td.us {
-        background: rgba(227, 238, 242, 0.55);
+        background: rgba(230, 238, 243, 0.55);
         font-weight: 700;
       }
       .compare tbody tr:last-child td,
@@ -1133,7 +1133,7 @@
         text-align: center;
         color: #fff;
         background:
-          radial-gradient(120% 140% at 0% 100%, #1d6b62 0%, transparent 55%),
+          radial-gradient(120% 140% at 0% 100%, #609bbe 0%, transparent 55%),
           radial-gradient(90% 120% at 100% 0%, #2f5b86 0%, transparent 55%),
           var(--teal-pressed);
       }
@@ -1212,7 +1212,7 @@
         z-index: 40;
         transform: translateY(140%);
         transition: transform 0.25s;
-        box-shadow: 0 10px 30px rgba(10, 54, 64, 0.35);
+        box-shadow: 0 10px 30px rgba(44, 74, 92, 0.35);
       }
       .mobile-cta.show {
         transform: none;
@@ -1528,14 +1528,13 @@
     <!-- ===================== NAV ===================== -->
     <header class="nav" id="top">
       <div class="wrap">
-        <a class="brand" href="#top" aria-label="Vitalitree home">
-          <img class="brand-logo" src="assets/logo-160.png" alt="" width="44" height="44" />
-          Vitalitree
+        <a class="brand" href="#top" aria-label="Grove home">
+          <img class="brand-logo" src="assets/grove-logo.svg" alt="" width="136" height="36" />
         </a>
         <nav aria-label="Primary">
           <ul class="nav-links">
             <li><a href="#how">How it works</a></li>
-            <li><a href="#difference">Why Vitalitree</a></li>
+            <li><a href="#difference">Why Grove</a></li>
             <li><a href="#demo">Demo</a></li>
             <li><a href="#pricing">Pricing</a></li>
             <li><a href="#faq">FAQ</a></li>
@@ -1555,7 +1554,7 @@
             <span class="eyebrow">For families caring for an aging parent</span>
             <h1>Your family's health records, <em>finally in one place.</em></h1>
             <p class="lede">
-              Vitalitree gives your whole family one simple, shared, private health record. Snap a
+              Grove gives your whole family one simple, shared, private health record. Snap a
               photo of any medical document, prepare for appointments together, and stop chasing
               updates through group chats.
             </p>
@@ -1573,7 +1572,7 @@
           </div>
 
           <!-- Phone: caregiver "Your Care Circle" screen (POC app/(tabs)/family.tsx) -->
-          <div class="phone-stage" aria-label="Vitalitree app: caregiver view of the family care circle">
+          <div class="phone-stage" aria-label="Grove app: caregiver view of the family care circle">
             <div class="float-badge" style="left: -24px; top: 330px" aria-hidden="true">
               <span class="ic"><svg><use href="#i-camera" /></svg></span>
               <span>Lab result added<small>From a photo · no typing</small></span>
@@ -1681,7 +1680,7 @@
             <span class="eyebrow">One record, two views</span>
             <h2>Independence for your parent. Peace of mind for you.</h2>
             <p>
-              Vitalitree is built for both sides of the care relationship, so nobody has to give up
+              Grove is built for both sides of the care relationship, so nobody has to give up
               control to stay in the loop.
             </p>
           </div>
@@ -1803,7 +1802,7 @@
               <div>
                 <span class="gain"><svg aria-hidden="true"><use href="#i-check" /></svg>Save time</span>
                 <h3>Snap a photo. It becomes a record.</h3>
-                <p>Lab results, prescriptions, doctor's notes. Take a picture and Vitalitree files it, searchable in seconds. No typing.</p>
+                <p>Lab results, prescriptions, doctor's notes. Take a picture and Grove files it, searchable in seconds. No typing.</p>
               </div>
             </article>
             <article class="benefit reveal">
@@ -1838,8 +1837,8 @@
       <section id="difference" style="padding-top: 0">
         <div class="wrap">
           <div class="section-head reveal">
-            <span class="eyebrow">Why Vitalitree</span>
-            <h2>Patient portals were built for clinics. Vitalitree is built for families.</h2>
+            <span class="eyebrow">Why Grove</span>
+            <h2>Patient portals were built for clinics. Grove is built for families.</h2>
             <p>
               Hospital and provincial portals show you one person's records from one system. We bring
               every record, from every provider, into one place the whole family can share.
@@ -1851,39 +1850,39 @@
               <thead>
                 <tr>
                   <th scope="col"><span class="sr-only">Feature</span></th>
-                  <th scope="col" class="us">Vitalitree</th>
+                  <th scope="col" class="us">Grove</th>
                   <th scope="col">Hospital &amp; provincial portals</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <th scope="row">Whole family in one place<small>Parents, siblings and partners in one care circle</small></th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Built in</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Built in</span></td>
                   <td data-col="Portals"><span class="part"><svg aria-hidden="true"><use href="#i-minus-circle" /></svg>Limited proxy access, if offered</span></td>
                 </tr>
                 <tr>
                   <th scope="row">Records from any provider<small>Paper, PDFs, any clinic or province</small></th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Snap a photo of anything</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Snap a photo of anything</span></td>
                   <td data-col="Portals"><span class="no"><svg aria-hidden="true"><use href="#i-x-circle" /></svg>Only their own system</span></td>
                 </tr>
                 <tr>
                   <th scope="row">Visit prep with family questions</th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>One shared question list + answers</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>One shared question list + answers</span></td>
                   <td data-col="Portals"><span class="no"><svg aria-hidden="true"><use href="#i-x-circle" /></svg>Not available</span></td>
                 </tr>
                 <tr>
                   <th scope="row">Per-person sharing controls</th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Each person approves what's shared</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Each person approves what's shared</span></td>
                   <td data-col="Portals"><span class="part"><svg aria-hidden="true"><use href="#i-minus-circle" /></svg>Proxy access only if the clinic allows it</span></td>
                 </tr>
                 <tr>
                   <th scope="row">Designed for older adults<small>Large text, big buttons, fewer screens</small></th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Accessibility-first</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Accessibility-first</span></td>
                   <td data-col="Portals"><span class="part"><svg aria-hidden="true"><use href="#i-minus-circle" /></svg>Varies</span></td>
                 </tr>
                 <tr>
                   <th scope="row">One login for everything</th>
-                  <td class="us" data-col="Vitalitree"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Yes</span></td>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>Yes</span></td>
                   <td data-col="Portals"><span class="no"><svg aria-hidden="true"><use href="#i-x-circle" /></svg>A login per clinic</span></td>
                 </tr>
               </tbody>
@@ -1901,7 +1900,7 @@
         <div class="wrap">
           <div class="section-head center reveal">
             <span class="eyebrow">Interactive Demo</span>
-            <h2>Try Vitalitree live on your phone.</h2>
+            <h2>Try Grove live on your phone.</h2>
             <p>
               Experience the caregiver and senior modes firsthand — no account or credit card needed.
             </p>
@@ -1960,7 +1959,7 @@
 
                   <!-- Live Demo QR Code -->
                   <div class="qr-box" id="demo-qr-wrapper">
-                    <img src="WEB_QR.svg" alt="Scan with your phone camera to open Vitalitree" class="qr-img" />
+                    <img src="WEB_QR.svg" alt="Scan with your phone camera to open Grove" class="qr-img" />
                   </div>
 
                   <p class="qr-caption"><strong>Scan with your phone camera</strong></p>
@@ -2061,7 +2060,7 @@
             <details>
               <summary>Can I use it today?<svg aria-hidden="true"><use href="#i-chev-down" /></svg></summary>
               <div class="a">
-                Vitalitree is in early release. You can try the full experience in our live demo now.
+                Grove is in early release. You can try the full experience in our live demo now.
               </div>
             </details>
           </div>
@@ -2073,7 +2072,7 @@
         <div class="wrap">
           <div class="final-box reveal">
             <h2>Give your family one place to care, together.</h2>
-            <p>See how Vitalitree works for both you and the people you look after. It takes two minutes.</p>
+            <p>See how Grove works for both you and the people you look after. It takes two minutes.</p>
             <div class="cta-row">
               <a class="btn btn-light demo-link" href="#demo">
                 Try the live demo
@@ -2090,9 +2089,8 @@
       <div class="wrap">
         <div class="foot-grid">
           <div>
-            <a class="brand" href="#top" style="margin-bottom: 12px">
-              <img class="brand-logo" src="assets/logo-160.png" alt="" width="44" height="44" />
-              Vitalitree
+            <a class="brand" href="#top" aria-label="Grove home" style="margin-bottom: 12px">
+              <img class="brand-logo" src="assets/grove-logo.svg" alt="" width="136" height="36" />
             </a>
             <p>One simple, shared, private place for your family's health records. Proudly built in Victoria, BC.</p>
           </div>
@@ -2100,7 +2098,7 @@
             <h4>Product</h4>
             <ul>
               <li><a href="#how">How it works</a></li>
-              <li><a href="#difference">Why Vitalitree</a></li>
+              <li><a href="#difference">Why Grove</a></li>
               <li><a href="#demo">Demo</a></li>
               <li><a href="#pricing">Pricing</a></li>
               <li><a class="demo-link" href="#demo">Live demo</a></li>
@@ -2115,7 +2113,7 @@
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© 2026 Vitalitree · A SENG 455 / COM 450 project, University of Victoria</span>        </div>
+          <span>© 2026 Grove · A SENG 455 / COM 450 project, University of Victoria</span>        </div>
       </div>
     </footer>
 

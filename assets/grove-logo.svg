@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 250 990 262" width="990" height="262" role="img" aria-label="GROVE">
+  <title>GROVE</title>
+  <g fill="#3B6178" fill-rule="evenodd">
+    <!-- G: ring with a horizontal-cut opening on the right -->
+    <path d="M251.9 339 A115 115 0 1 0 259.9 387 H231.8 A87 87 0 1 1 220.9 339 Z"/>
+    <!-- R -->
+    <rect x="272" y="270" width="27" height="223"/>
+    <path d="M272 270 H361.5 A71.5 71.5 0 0 1 361.5 413 H272 Z M299 297 H361.5 A44.5 44.5 0 0 1 361.5 386 H299 Z"/>
+    <path d="M340.8 400 H373.8 L437 493 H404 Z"/>
+    <!-- O -->
+    <path d="M552 266 A115.5 115.5 0 1 1 551.99 266 Z M552 293.5 A88 88 0 1 0 552.01 293.5 Z"/>
+    <!-- V -->
+    <path d="M647 270 H676 L748.5 451.25 L821 270 H850 L761 493 H736 Z"/>
+    <!-- E -->
+    <path d="M853 270 H989 V297 H880 V367 H979 V393 H880 V466 H991 V493 H853 Z"/>
+  </g>
+  <defs>
+    <!-- Outer circle of the G: the line ends exactly on its edge -->
+    <clipPath id="g-edge">
+      <circle cx="145" cy="381.5" r="115"/>
+    </clipPath>
+  </defs>
+  <!-- Heartbeat line: one baseline (y=379) resting on the G's lower terminal,
+       symmetric spike with equal slopes, flush finish at the circle edge -->
+  <g clip-path="url(#g-edge)">
+    <path d="M103 379 H140 L160 407 L200 351 L220 379 H270"
+          fill="none" stroke="#609BBE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
