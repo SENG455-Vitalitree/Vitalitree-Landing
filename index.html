@@ -469,6 +469,9 @@
         gap: 10px;
         overflow: hidden;
       }
+      .app-body > * {
+        flex-shrink: 0;
+      }
       .m-card {
         background: var(--surface);
         border: 1px solid var(--border);
@@ -626,20 +629,280 @@
         font-size: 19px;
         padding: 15px;
       }
-      .q-head {
+      /* Profile screen (components/profile/ProfileHeaderCard + ProfileSectionCard) */
+      .p-head {
+        padding: 0;
+        overflow: hidden;
+      }
+      .p-banner {
+        height: 40px;
+        background: var(--teal);
+      }
+      .p-inner {
+        padding: 0 12px 12px;
+      }
+      .p-top {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-top: -26px;
+        margin-bottom: 8px;
+      }
+      .p-avatar {
+        width: 56px;
+        height: 56px;
+        border-radius: 999px;
+        background: var(--tint);
+        color: var(--teal);
+        border: 3px solid var(--surface);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        font-size: 18px;
+      }
+      .p-edit {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 5px 10px;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--teal);
+      }
+      .p-edit svg {
+        width: 12px;
+        height: 12px;
+      }
+      .p-name {
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .p-dob {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: var(--text-soft);
+        font-size: 12px;
+      }
+      .p-dob svg {
+        width: 12px;
+        height: 12px;
+      }
+      .p-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin-top: 8px;
+      }
+      .p-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        border-radius: 999px;
+        padding: 3px 8px;
+        font-size: 11px;
+        font-weight: 700;
+        border: 1px solid var(--border);
+        background: var(--background);
+      }
+      .p-chip svg {
+        width: 11px;
+        height: 11px;
+        color: var(--teal);
+      }
+      .p-chip.tint {
+        background: var(--tint);
+        border-color: var(--tint);
+        color: var(--teal);
+      }
+      .p-chip.green {
+        background: #dcfce7;
+        border-color: #dcfce7;
+        color: var(--success);
+      }
+      .p-chip.green svg {
+        color: var(--success);
+      }
+      .m-btn.pill {
+        border-radius: 999px;
+        padding: 8px;
+        font-size: 12px;
+      }
+      .m-btn.pill svg {
+        width: 14px;
+        height: 14px;
+      }
+      .sec-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .sec-ico {
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+        background: var(--tint);
+        color: var(--teal);
+        display: grid;
+        place-items: center;
+        flex: none;
+      }
+      .sec-ico svg {
+        width: 16px;
+        height: 16px;
+      }
+      .sec-title {
+        flex: 1;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .sec-act {
+        width: 16px;
+        height: 16px;
+        color: var(--text);
+        margin: 0 4px;
+      }
+      .sec-row {
+        padding: 7px 2px 0;
+      }
+      .sec-row + .sec-row {
+        border-top: 1px solid var(--border);
+        margin-top: 7px;
+      }
+      .sec-row .t {
+        font-weight: 700;
+        font-size: 13px;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 10px;
+        font-weight: 700;
+        border-radius: 999px;
+        padding: 1px 7px;
+        background: var(--tint);
+        color: var(--teal);
+      }
+      .badge.green {
+        background: #dcfce7;
+        color: var(--success);
+      }
+      .badge.red {
+        background: #fee2e2;
+        color: var(--danger);
+      }
+
+      /* Records screen (app/(tabs)/(records)/records.tsx + RecordCard) */
+      .r-bar {
+        padding: 6px 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      .r-search {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 9px 10px;
+        color: #9ca3af;
+        font-size: 13px;
+      }
+      .r-search svg {
+        width: 15px;
+        height: 15px;
+        color: var(--text-soft);
+      }
+      .r-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 12px;
+      }
+      .r-row svg {
+        width: 13px;
+        height: 13px;
+        flex: none;
+      }
+      .r-sort,
+      .r-filter {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-weight: 700;
+      }
+      .r-sort {
+        color: var(--teal);
+      }
+      .r-filter svg:first-child {
+        color: var(--teal);
+      }
+      .r-count {
         background: var(--teal);
         color: #fff;
+        font-size: 10px;
         font-weight: 700;
-        padding: 10px 14px;
-        margin: -14px -14px 10px;
-        display: flex;
-        gap: 8px;
-        align-items: center;
-        font-size: 17px;
+        border-radius: 999px;
+        padding: 0 6px;
       }
-      .q-head svg {
-        width: 20px;
-        height: 20px;
+      .r-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        margin-top: 6px;
+        border: 1px solid rgba(59, 97, 120, 0.4);
+        background: rgba(59, 97, 120, 0.1);
+        color: var(--teal);
+        border-radius: 999px;
+        padding: 1px 8px;
+        font-size: 11px;
+      }
+      .r-pill svg {
+        width: 10px;
+        height: 10px;
+      }
+      .r-card {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 11px 12px;
+      }
+      .r-card .t {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .r-card .t svg {
+        width: 14px;
+        height: 14px;
+        flex: none;
+      }
+      .r-card .cat {
+        color: var(--teal);
+        font-size: 12px;
+        font-weight: 700;
+        margin-top: 2px;
+      }
+      .r-card .meta {
+        display: flex;
+        gap: 12px;
+        font-size: 12px;
+        margin-top: 3px;
+      }
+      .r-card .meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .r-card .meta svg {
+        width: 12px;
+        height: 12px;
+        color: var(--text-soft);
       }
 
       .float-badge {
@@ -1507,7 +1770,20 @@
       <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></symbol>
       <symbol id="i-pill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z" /><path d="m8.5 8.5 7 7" /></symbol>
       <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8M10 9H8" /></symbol>
-      <symbol id="i-question" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01" /></symbol>
+      <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></symbol>
+      <symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></symbol>
+      <symbol id="i-heart-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+      <symbol id="i-file-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4M12 18v-6M9 15l3 3 3-3" /></symbol>
+      <symbol id="i-plus-plain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14" /></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4" /></symbol>
+      <symbol id="i-sort" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16" /></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /><path d="M8.5 2h7M7 16h10" /></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4M12 17h.01" /></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12" /></symbol>
+      <symbol id="i-clipboard-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M12 11h4M12 16h4M8 11h.01M8 16h.01" /></symbol>
       <symbol id="i-chev-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></symbol>
       <symbol id="i-chev-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></symbol>
       <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></symbol>
@@ -1594,7 +1870,7 @@
                       <div class="m-avatar">P</div>
                       <div style="flex: 1">
                         <div class="m-row" style="gap: 6px">
-                          <span class="m-name">Patricia</span><span class="m-chip">Mom · 76</span>
+                          <span class="m-name">Patricia</span><span class="m-chip">Mom · 86</span>
                         </div>
                         <div class="m-meta">Victoria, BC</div>
                       </div>
@@ -1606,8 +1882,8 @@
                       <div class="m-meta">Tomorrow · 10:30 AM · Victoria Heart Health Clinic</div>
                     </div>
                     <div class="m-row" style="margin-top: 10px; gap: 8px">
-                      <div class="m-btn" style="flex: 1; padding: 10px">
-                        <svg><use href="#i-question" /></svg>Suggest a question
+                      <div class="m-btn outline" style="flex: 1; padding: 10px">
+                        <svg><use href="#i-clipboard-list" /></svg>Medical profile
                       </div>
                     </div>
                   </div>
@@ -1622,7 +1898,7 @@
                   <div class="m-card" style="display: grid; gap: 10px">
                     <div class="m-row">
                       <div class="m-avatar sm">M</div>
-                      <div style="flex: 1"><div class="m-name" style="font-size: 14px">Mark <span class="m-chip">Brother</span></div><div class="m-meta">Sees visits &amp; questions</div></div>
+                      <div style="flex: 1"><div class="m-name" style="font-size: 14px">Mark <span class="m-chip">Brother</span></div><div class="m-meta">Sees visits &amp; records</div></div>
                       <svg class="m-ico"><use href="#i-chev-right" /></svg>
                     </div>
                     <div class="m-row">
@@ -1688,8 +1964,8 @@
           <div class="persp-grid">
             <div class="reveal">
               <div class="seg" role="tablist" aria-label="Choose a perspective">
-                <button role="tab" id="tab-senior" aria-controls="panel-senior" aria-selected="true">Patricia, 76</button>
-                <button role="tab" id="tab-care" aria-controls="panel-care" aria-selected="false" tabindex="-1">Carly, 48</button>
+                <button role="tab" id="tab-senior" aria-controls="panel-senior" aria-selected="true">Patricia, 86</button>
+                <button role="tab" id="tab-care" aria-controls="panel-care" aria-selected="false" tabindex="-1">Carly, 55</button>
               </div>
 
               <div class="persp-panel" role="tabpanel" id="panel-senior" aria-labelledby="tab-senior">
@@ -1697,7 +1973,7 @@
                 <p class="who">Large, clear screens designed for older eyes and hands.</p>
                 <ul class="ticks">
                   <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>See what's next at a glance</b><span class="d">Who, when and where, in big, readable type.</span></span></li>
-                  <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Walk in prepared</b><span class="d">Your family's questions and your own, in one list ready for the visit.</span></span></li>
+                  <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Your medical history in one profile</b><span class="d">Conditions, medications, allergies and your care team, ready to export as a PDF for any visit.</span></span></li>
                   <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>You stay in control</b><span class="d">You choose what each family member can see, and can change it anytime.</span></span></li>
                 </ul>
               </div>
@@ -1707,7 +1983,7 @@
                 <p class="who">One place the whole family can check, wherever you live.</p>
                 <ul class="ticks">
                   <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Everyone in one care circle</b><span class="d">Mom, Dad and your siblings together, each person's records kept separate.</span></span></li>
-                  <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Suggest questions before the visit</b><span class="d">See when each one is approved, then read the doctor's answer afterward.</span></span></li>
+                  <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Every record, easy to find</b><span class="d">Search lab results, clinical notes and prescriptions, and filter by family member.</span></span></li>
                   <li><span class="tk"><svg aria-hidden="true"><use href="#i-check" /></svg></span><span><b>Help from a distance</b><span class="d">Long-distance siblings see the same up-to-date information.</span></span></li>
                 </ul>
               </div>
@@ -1721,65 +1997,125 @@
             </div>
 
             <div class="phone-stage reveal">
-              <!-- Senior screen (app components/senior/AppointmentCards + QuestionsForDoctorCard) -->
-              <div class="phone" data-view="senior" aria-label="Patricia's view: large-text upcoming visit and questions for her doctor">
-                <div class="screen senior">
-                  <div class="status"><span>9:41</span><span>●●● ▮</span></div>
-                  <div class="app-head"><div class="t">Hello, Patricia</div></div>
-                  <div class="app-body">
-                    <div class="m-card">
-                      <div class="m-label" style="font-size: 14px"><svg><use href="#i-calendar" /></svg>Upcoming Visit</div>
-                      <div class="big" style="margin-top: 6px">Tomorrow</div>
-                      <div class="m-line"><svg><use href="#i-steth" /></svg>Dr. Bob Chen, Cardiology</div>
-                      <div class="m-line"><svg><use href="#i-clock" /></svg><b>10:30 AM</b></div>
-                      <div class="m-line"><svg><use href="#i-pin" /></svg>Victoria Heart Health Clinic</div>
-                    </div>
-                    <div class="m-card focus" style="overflow: hidden">
-                      <div class="q-head"><svg><use href="#i-question" /></svg>Questions for My Doctor</div>
-                      <div class="m-chip tint" style="font-size: 13px">From Carly</div>
-                      <div style="font-size: 17px; margin-top: 4px">Could the afternoon dizziness be from my Metoprolol?</div>
-                      <div style="height: 2px; background: var(--border); margin: 12px 0"></div>
-                      <div class="m-chip" style="font-size: 13px">Your question</div>
-                      <div style="font-size: 17px; margin-top: 4px">Do I still need the morning blood test?</div>
-                    </div>
-                    <div class="m-btn"><svg><use href="#i-plus" /></svg>Add a Question</div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Caregiver screen -->
-              <div class="phone" data-view="care" aria-label="Carly's view: suggest a question for Mom's visit" hidden>
+              <!-- Patricia: Profile tab (components/profile/MedicalProfileView) -->
+              <div class="phone" data-view="senior" aria-label="Patricia's medical profile: conditions, medications and allergies in one place">
                 <div class="screen">
                   <div class="status"><span>9:41</span><span>●●● ▮</span></div>
                   <div class="app-head">
-                    <div class="s">Patricia · Cardiology · Tomorrow 10:30 AM</div>
-                    <div class="t">Visit Questions</div>
+                    <div class="t">Profile</div>
+                    <div class="s">Progressive medical profile &amp; settings</div>
                   </div>
                   <div class="app-body">
-                    <div class="m-card">
-                      <div class="m-label"><svg><use href="#i-question" /></svg>Visit question</div>
-                      <div class="m-card" style="margin-top: 8px; min-height: 64px; color: var(--text-soft)">Ask about her new BP readings…</div>
-                      <div class="m-btn" style="margin-top: 8px">Submit question</div>
-                    </div>
-                    <div class="m-sub">Mom's visit list</div>
-                    <div class="m-card">
-                      <div class="m-row" style="justify-content: space-between"><span class="m-name" style="font-size: 14px">Could the dizziness be from Metoprolol?</span></div>
-                      <div class="m-row" style="margin-top: 6px; gap: 6px"><span class="m-chip tint">Approved for Doctor</span><span class="m-meta">9:12 AM</span></div>
-                      <div class="m-card" style="margin-top: 8px; background: #eaf4ee; border-color: #cfe5d7">
-                        <div class="m-label" style="color: var(--success)"><svg style="color: var(--success)"><use href="#i-check-circle" /></svg>Answered by Dr. Chen</div>
-                        <div style="margin-top: 4px">Possibly. Keep a blood pressure log for two weeks, then follow up.</div>
+                    <div class="m-card p-head">
+                      <div class="p-banner"></div>
+                      <div class="p-inner">
+                        <div class="p-top">
+                          <div class="p-avatar">PR</div>
+                          <span class="p-edit"><svg><use href="#i-pencil" /></svg>Edit</span>
+                        </div>
+                        <div class="p-name">Patricia Rogers</div>
+                        <div class="p-dob"><svg><use href="#i-calendar" /></svg>Born 1940-04-12 • Age 86</div>
+                        <div class="p-chips">
+                          <span class="p-chip tint"><svg><use href="#i-droplet" /></svg>Blood type: O+</span>
+                          <span class="p-chip green"><svg><use href="#i-heart" /></svg>Organ Donor</span>
+                          <span class="p-chip"><svg><use href="#i-phone" /></svg>EC: Carly Rogers (Daughter)</span>
+                        </div>
+                        <div class="m-row" style="gap: 6px; margin-top: 10px">
+                          <div class="m-btn pill" style="flex: 1"><svg><use href="#i-plus-plain" /></svg>Add section</div>
+                          <div class="m-btn outline pill" style="flex: 1"><svg><use href="#i-file-down" /></svg>Export PDF</div>
+                        </div>
                       </div>
                     </div>
                     <div class="m-card">
-                      <div class="m-label"><svg><use href="#i-file" /></svg>Recent relevant records</div>
-                      <div class="m-row" style="margin-top: 8px"><svg class="m-ico"><use href="#i-file" /></svg><div style="flex: 1"><div class="m-name" style="font-size: 14px">Blood Pressure Log</div><div class="m-meta">Updated 2 days ago</div></div></div>
+                      <div class="sec-head">
+                        <span class="sec-ico"><svg><use href="#i-heart-pulse" /></svg></span>
+                        <span class="sec-title">Conditions &amp; Diagnoses</span>
+                        <svg class="sec-act"><use href="#i-plus-plain" /></svg><svg class="sec-act"><use href="#i-pencil" /></svg>
+                      </div>
+                      <div class="sec-row"><div class="m-row" style="gap: 6px"><span class="t">Atrial Fibrillation</span><span class="badge green">Managed</span></div><div class="m-meta">Diagnosed 2021</div></div>
+                      <div class="sec-row"><div class="m-row" style="gap: 6px"><span class="t">Hypertension</span><span class="badge">Active</span></div><div class="m-meta">Diagnosed 2018</div></div>
+                    </div>
+                    <div class="m-card">
+                      <div class="sec-head">
+                        <span class="sec-ico"><svg><use href="#i-pill" /></svg></span>
+                        <span class="sec-title">Medications</span>
+                        <svg class="sec-act"><use href="#i-plus-plain" /></svg><svg class="sec-act"><use href="#i-pencil" /></svg>
+                      </div>
+                      <div class="sec-row"><div class="m-row" style="gap: 6px"><span class="t">Apixaban (Eliquis)</span><span class="badge green">Current</span></div><div class="m-meta">5 mg • Twice daily</div></div>
+                      <div class="sec-row"><div class="m-row" style="gap: 6px"><span class="t">Lisinopril</span><span class="badge green">Current</span></div><div class="m-meta">10 mg • Once daily (morning)</div></div>
+                    </div>
+                    <div class="m-card">
+                      <div class="sec-head">
+                        <span class="sec-ico"><svg><use href="#i-alert" /></svg></span>
+                        <span class="sec-title">Allergies &amp; Reactions</span>
+                        <svg class="sec-act"><use href="#i-plus-plain" /></svg><svg class="sec-act"><use href="#i-pencil" /></svg>
+                      </div>
+                      <div class="sec-row"><div class="m-row" style="gap: 6px"><span class="t">Penicillin</span><span class="badge red">Severe</span></div><div class="m-meta">Reaction: Hives and facial swelling</div></div>
                     </div>
                   </div>
                   <div class="tabbar">
                     <span><svg><use href="#i-home" /></svg>Home</span>
                     <span><svg><use href="#i-file" /></svg>Records</span>
                     <span><svg><use href="#i-plus" /></svg>Add</span>
-                    <span class="on"><svg><use href="#i-users" /></svg>Family</span>
+                    <span><svg><use href="#i-users" /></svg>Family</span>
+                    <span class="on"><svg><use href="#i-user" /></svg>Profile</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Carly: Records tab (app/(tabs)/(records)/records.tsx + RecordCard) -->
+              <div class="phone" data-view="care" aria-label="Carly's view: Mom's records, searchable and filtered by family member" hidden>
+                <div class="screen">
+                  <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+                  <div class="app-head">
+                    <div class="t">Records</div>
+                    <div class="s">Documents &amp; health history</div>
+                  </div>
+                  <div class="r-bar">
+                    <div class="r-search"><svg><use href="#i-search" /></svg>Search title, clinic, or keyword</div>
+                  </div>
+                  <div class="r-bar r-row" style="color: var(--text-soft)">
+                    <span>3 records</span>
+                    <span class="r-sort"><svg><use href="#i-sort" /></svg>Newest first</span>
+                  </div>
+                  <div class="r-bar" style="padding-bottom: 8px">
+                    <div class="r-row">
+                      <span class="r-filter"><svg><use href="#i-sliders" /></svg>Filter records <span class="r-count">1</span></span>
+                      <span style="display: inline-flex; gap: 10px; align-items: center"><span style="color: var(--teal); font-size: 11px; font-weight: 700">Clear</span><svg style="color: var(--text-soft)"><use href="#i-chev-down" /></svg></span>
+                    </div>
+                    <span class="r-pill">Patricia<svg><use href="#i-x" /></svg></span>
+                  </div>
+                  <div class="app-body" style="padding-top: 12px">
+                    <div class="m-card r-card">
+                      <div style="flex: 1">
+                        <div class="t"><svg style="color: var(--teal)"><use href="#i-flask" /></svg>Cardio Record</div>
+                        <div class="cat">Lab Result</div>
+                        <div class="meta"><span><svg><use href="#i-calendar" /></svg>2026-10-22</span><span><svg><use href="#i-user" /></svg>Dr. Bob Chen</span></div>
+                      </div>
+                      <svg class="m-ico" style="color: var(--text-soft)"><use href="#i-chev-right" /></svg>
+                    </div>
+                    <div class="m-card r-card">
+                      <div style="flex: 1">
+                        <div class="t"><svg style="color: var(--teal)"><use href="#i-steth" /></svg>Pathology &amp; CaseView Report</div>
+                        <div class="cat">Clinical Note</div>
+                        <div class="meta"><span><svg><use href="#i-calendar" /></svg>2026-10-15</span><span><svg><use href="#i-user" /></svg>Dr. Alan Mercer</span></div>
+                      </div>
+                      <svg class="m-ico" style="color: var(--text-soft)"><use href="#i-chev-right" /></svg>
+                    </div>
+                    <div class="m-card r-card">
+                      <div style="flex: 1">
+                        <div class="t"><svg style="color: var(--text)"><use href="#i-file" /></svg>Lisinopril 10 mg</div>
+                        <div class="cat">Prescription</div>
+                        <div class="meta"><span><svg><use href="#i-calendar" /></svg>2026-09-30</span><span><svg><use href="#i-user" /></svg>Dr. Priya Patel</span></div>
+                      </div>
+                      <svg class="m-ico" style="color: var(--text-soft)"><use href="#i-chev-right" /></svg>
+                    </div>
+                  </div>
+                  <div class="tabbar">
+                    <span><svg><use href="#i-home" /></svg>Home</span>
+                    <span class="on"><svg><use href="#i-file" /></svg>Records</span>
+                    <span><svg><use href="#i-plus" /></svg>Add</span>
+                    <span><svg><use href="#i-users" /></svg>Family</span>
                     <span><svg><use href="#i-user" /></svg>Profile</span>
                   </div>
                 </div>
@@ -1794,7 +2130,7 @@
         <div class="wrap">
           <div class="section-head center reveal">
             <span class="eyebrow">How it helps</span>
-            <h2>Less time managing paperwork. More time with family.</h2>
+            <h2>One place for every record, for everyone you care for.</h2>
           </div>
           <div class="benefits">
             <article class="benefit reveal">
@@ -1817,8 +2153,8 @@
               <span class="icon-dot"><svg aria-hidden="true"><use href="#i-clipboard" /></svg></span>
               <div>
                 <span class="gain"><svg aria-hidden="true"><use href="#i-check" /></svg>Peace of mind</span>
-                <h3>Walk into every visit prepared</h3>
-                <p>Collect the family's questions beforehand, bring one clear list to the visit, and share what the doctor said afterward.</p>
+                <h3>A medical profile for everyone</h3>
+                <p>Conditions, medications, allergies and care team in one profile per person. Export it as a PDF before any visit.</p>
               </div>
             </article>
             <article class="benefit reveal">
@@ -1866,8 +2202,8 @@
                   <td data-col="Portals"><span class="no"><svg aria-hidden="true"><use href="#i-x-circle" /></svg>Only their own system</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">Visit prep with family questions</th>
-                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>One shared question list + answers</span></td>
+                  <th scope="row">Shareable medical profile<small>Conditions, medications, allergies, care team</small></th>
+                  <td class="us" data-col="Grove"><span class="yes"><svg aria-hidden="true"><use href="#i-check-circle" /></svg>One profile per person, export as PDF</span></td>
                   <td data-col="Portals"><span class="no"><svg aria-hidden="true"><use href="#i-x-circle" /></svg>Not available</span></td>
                 </tr>
                 <tr>
@@ -1935,7 +2271,7 @@
                     <div class="step-content">
                       <h3>Test live features</h3>
                       <p>
-                        Explore doctor visit prep, question suggestions, and switch between caregiver and senior views.
+                        Browse the family's records, open a medical profile, and switch between caregiver and senior views.
                       </p>
                     </div>
                   </li>
@@ -1981,25 +2317,27 @@
           </div>
           <div class="plans">
             <article class="plan reveal">
-              <h3>Free</h3>
+              <h3>Individual</h3>
               <div class="price"><span class="amt">$0</span><span class="per">CAD</span></div>
-              <p style="color: var(--text-soft)">Try uploading documents and set up your care circle.</p>
+              <p style="color: var(--text-soft)">Free forever for keeping your own records organized.</p>
               <ul>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>One profile</span></li>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>A small care circle</span></li>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Limited encrypted storage in Canada</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>One personal profile</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Photo-based record capture</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Medical profile with PDF export</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Encrypted storage in Canada</span></li>
+                <li><span class="no" style="gap: 10px"><svg aria-hidden="true" style="width: 20px; height: 20px; margin-top: 3px"><use href="#i-x-circle" /></svg>No family sharing</span></li>
               </ul>
               <a class="btn btn-secondary demo-link" href="#demo">Start free</a>
             </article>
             <article class="plan featured reveal">
               <span class="tag">Recommended for families</span>
               <h3>Family</h3>
-              <div class="price"><span class="amt">$8</span><span class="per">CAD / month</span></div>
-              <p style="color: var(--text-soft)">Or $80 CAD / year. Everything your care circle needs.</p>
+              <div class="price"><span class="amt">$8.99</span><span class="per">CAD / month</span></div>
+              <p style="color: var(--text-soft)">Or $89.99 CAD / year. Everything your care circle needs.</p>
               <ul>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Unlimited care circle members</span></li>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Photo-based record capture</span></li>
-                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Shared visit prep &amp; the doctor's answers</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Everything in Individual</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Family sharing with your whole care circle</span></li>
+                <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Profiles and records for every family member</span></li>
                 <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Per-person sharing controls</span></li>
                 <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>Reminders &amp; calendar sync <span class="planned">Coming soon</span></span></li>
               </ul>
@@ -2053,8 +2391,8 @@
             <details>
               <summary>How much does it cost?<svg aria-hidden="true"><use href="#i-chev-down" /></svg></summary>
               <div class="a">
-                There's a free plan to get started. The Family plan is $8 CAD per month, or $80 per year,
-                for your whole care circle. You can try the live demo without an account or credit card.
+                The Individual plan is free for your own records (it doesn't include family sharing). The
+                Family plan is $8.99 CAD per month, or $89.99 per year, for your whole care circle. You can try the live demo without an account or credit card.
               </div>
             </details>
             <details>
